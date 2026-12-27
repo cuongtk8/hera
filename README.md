@@ -1,13 +1,12 @@
 # hera
 
+> **Note:** an old personal project, no longer actively maintained.
+
 👩🏼‍💻 Simple and lightweight GraphQL client.
 
 [![All Contributors](https://img.shields.io/badge/all_contributors-1-orange.svg)](#contributors)
-[![Build Status](https://travis-ci.com/103cuong/hera.svg?branch=main)](https://travis-ci.com/103cuong/hera)
 ![npm](https://img.shields.io/npm/v/hera-js.svg)
-![david](https://img.shields.io/david/103cuong/hera.svg)
-[![Hits-of-Code](https://hitsofcode.com/github/103cuong/hera)](https://hitsofcode.com/view/github/103cuong/hera)
-[![GitHub](https://img.shields.io/github/license/103cuong/hera.svg)](https://github.com/103cuong/hera/blob/master/LICENSE)
+[![GitHub](https://img.shields.io/github/license/cuongtk8/hera.svg)](https://github.com/cuongtk8/hera/blob/master/LICENSE)
 
 ## 🧰 installation
 
@@ -251,7 +250,7 @@ Thanks goes to these wonderful people ([emoji key](https://allcontributors.org/d
 
 <!-- ALL-CONTRIBUTORS-LIST:START - Do not remove or modify this section -->
 <!-- prettier-ignore -->
-<table><tr><td align="center"><a href="http://103cuong.me"><img src="https://avatars0.githubusercontent.com/u/34389409?v=4" width="100px;" alt="Cuong Duy Nguyen"/><br /><sub><b>Cuong Duy Nguyen</b></sub></a><br /><a href="https://github.com/103cuong/hera/commits?author=103cuong" title="Code">💻</a> <a href="https://github.com/103cuong/hera/commits?author=103cuong" title="Documentation">📖</a> <a href="https://github.com/103cuong/hera/commits?author=103cuong" title="Tests">⚠️</a> <a href="#review-103cuong" title="Reviewed Pull Requests">👀</a></td></tr></table>
+<table><tr><td align="center"><a href="http://103cuong.me"><img src="https://avatars0.githubusercontent.com/u/34389409?v=4" width="100px;" alt="Cuong Duy Nguyen"/><br /><sub><b>Cuong Duy Nguyen</b></sub></a><br /><a href="https://github.com/cuongtk8/hera/commits?author=103cuong" title="Code">💻</a> <a href="https://github.com/cuongtk8/hera/commits?author=103cuong" title="Documentation">📖</a> <a href="https://github.com/cuongtk8/hera/commits?author=103cuong" title="Tests">⚠️</a> <a href="#review-103cuong" title="Reviewed Pull Requests">👀</a></td></tr></table>
 
 <!-- ALL-CONTRIBUTORS-LIST:END -->
 
@@ -259,4 +258,4 @@ This project follows the [all-contributors](https://github.com/all-contributors/
 
 ## 📜 license
 
-MIT © [Cuong Tran](https://github.com/103cuong)
+MIT © [Cuong Tran](https://github.com/cuongtk8)
